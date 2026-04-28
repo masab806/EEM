@@ -1,0 +1,6 @@
+{
+  "Name": "Send-Certificate-in-mail-main",
+  "ProjectType": "Process",
+  "Description": "Blank Process",
+  "MainFile": "Uc1_certificateMail.xaml"
+}

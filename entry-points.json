@@ -1,0 +1,10 @@
+{
+  "$schema": "https://cloud.uipath.com/draft/2024-12/entry-point",
+  "entryPoints": [
+    {
+      "filePath": "Uc1_certificateMail.xaml",
+      "uniqueId": "9f97672a-9edd-468b-82ad-882beefdc8f6",
+      "type": "process"
+    }
+  ]
+}
